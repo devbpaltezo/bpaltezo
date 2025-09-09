@@ -1,0 +1,42 @@
+
+/* In your custom CSS or within tailwind.config.js's extend section */
+.wave-border::before,
+.wave-border::after {
+  content: '';
+  position: relative;
+  width: 200%; /* Adjust as needed */
+  height: 100%;
+  background-color: blue;
+  border-radius: 50%;
+  top: 0;
+  left: -10%; /* Adjust as needed */
+  transform-origin: 50% 100%;
+  transform: scaleY(0.5); /* Adjust for wave height */
+}
+
+.wave-border::before {
+  left: -100%;
+}
+
+.wave {
+  background-image: url('/wave.svg');
+  background-repeat: no-repeat;
+  background-size: contain;
+  object-fit: cover;
+  background-position: inherit;
+}
+
+.btn {
+  padding: 12px 30px;
+  border-radius: 8px;  
+}
+
+.btn:hover {
+  cursor: pointer;  
+  
+}
+
+.btn-primary {
+  background-color: rgb(10, 32, 90);
+  color: #fff;
+}
